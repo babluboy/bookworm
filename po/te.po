@@ -4,62 +4,70 @@ msgstr ""
 "POT-Creation-Date: 2019-12-28 17:43+0530\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"PO-Revision-Date: 2026-12-17 21:51+0000\n"
+"Last-Translator: Kishore <kishorenamala@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Telugu <https://hosted.weblate.org/projects/bookworm/bookworm/"
+"te/>\n"
+"Language: te\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: src/bookworm.vala:109
 msgid "Display version number"
-msgstr ""
+msgstr "సంస్కరణ సంఖ్యను ప్రదర్శించు"
 
 #: src/bookworm.vala:110
 msgid "Run Bookworm in debug mode"
-msgstr ""
+msgstr "బుక్‌వార్మ్‌ను డీబగ్ మోడ్‌లో రన్ చేయండి"
 
 #: src/bookworm.vala:111
 msgid "Run Bookworm in info mode"
-msgstr ""
+msgstr "బుక్‌వార్మ్‌ను ఇన్ఫో మోడ్‌లో రన్ చేయండి"
 
 #: src/bookworm.vala:112
 msgid "Automatically add new books from watched folders"
-msgstr ""
+msgstr "చూసిన ఫోల్డర్‌ల నుండి క్రొత్త పుస్తకాలను స్వయంచాలకంగా జోడించండి"
 
 #: src/utils.vala:552 src/utils.vala:639
 msgid "Cancel"
-msgstr ""
+msgstr "రద్దు"
 
 #: src/utils.vala:554 src/utils.vala:640
 msgid "Open"
-msgstr ""
+msgstr "తెరువు"
 
 #: src/utils.vala:556
 msgid "Save"
-msgstr ""
+msgstr "కాపాడుకొను"
 
 #: src/constants.vala.in:29
 msgid "An eBook Reader"
-msgstr ""
+msgstr "ఈ-బుక్ రీడర్"
 
 #: src/constants.vala.in:31
 msgid "Weblate Translators"
-msgstr ""
+msgstr "వెబ్‌లేట్ అనువాదకులు"
 
 #: src/constants.vala.in:37
 msgid "Website | Translation | Bug Tracker"
-msgstr ""
+msgstr "వెబ్‌సైట్ | అనువాదం | బగ్ ట్రాకర్"
 
 #: src/constants.vala.in:39
 msgid "Not Available"
-msgstr ""
+msgstr "అందుబాటులో లేదు"
 
 #: src/constants.vala.in:40 data/com.github.babluboy.bookworm.desktop.in:4
 msgid "eBook Reader"
-msgstr ""
+msgstr "ఈ-బుక్ రీడర్"
 
 #: src/constants.vala.in:41
 msgid "Search this book…"
-msgstr ""
+msgstr "ఈ పుస్తకంలో వెతకండి…"
 
 #: src/constants.vala.in:42
 msgid "Search by Title, Author and Tags"
-msgstr ""
+msgstr "శీర్షిక, రచయిత మరియు ట్యాగ్‌ల ద్వారా వెతకండి"
 
 #: src/constants.vala.in:43
 msgid "Looks like Bookworm has no books"
